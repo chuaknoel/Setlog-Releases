@@ -15,13 +15,13 @@
 
 成長指数は種目ごとに初日の値を1とします。重量・回数・時間は種目別グラフで確認できます。記録レベルは運動した日数に応じて上がります。
 
-## 正式リリース · 1.2.0-rc.5
+## 正式リリース · 1.2.0
 
-Android 8+  |  [APK をダウンロード](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk)  |  [リリースノート](./release/NOTES.ja.md)  |  [ウェブサイト](https://chuaknoel.github.io/Setlog-Releases/)
+Android 8+  |  [APK をダウンロード](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0/Setlog-1.2.0.apk)  |  [リリースノート](./release/NOTES.ja.md)  |  [ウェブサイト](https://chuaknoel.github.io/Setlog-Releases/)
 
 1.1 とは別にインストールされ、記録は自動で移行されません。旧アプリやデータを消さないでください。実機での検証はこれからです。エラーの自動送信は無効です。 QA 版とデータを共有しません。
 
-[v1.2.0-rc.5](https://github.com/chuaknoel/Setlog-Releases/releases/tag/v1.2.0-rc.5)  |  [SHA-256](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/SHA256SUMS)
+[v1.2.0](https://github.com/chuaknoel/Setlog-Releases/releases/tag/v1.2.0)  |  [SHA-256](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0/SHA256SUMS)
 
 ## 著作権とクレジット
 

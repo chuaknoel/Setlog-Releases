@@ -15,13 +15,13 @@ Cherchez parmi 121 exercices par matériel ou mouvement. Consultez les illustrat
 
 L’indice de progression prend pour base 1 la première séance de chaque exercice. Des graphiques distincts montrent charge, répétitions et durée. Le niveau dépend des jours d’entraînement.
 
-## Version officielle · 1.2.0-rc.5
+## Version officielle · 1.2.0
 
-Android 8+  |  [Télécharger l’APK](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk)  |  [Notes de version](./release/NOTES.fr.md)  |  [Site web](https://chuaknoel.github.io/Setlog-Releases/)
+Android 8+  |  [Télécharger l’APK](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0/Setlog-1.2.0.apk)  |  [Notes de version](./release/NOTES.fr.md)  |  [Site web](https://chuaknoel.github.io/Setlog-Releases/)
 
 Cette version s’installe à côté de la 1.1. Les données ne sont pas transférées automatiquement. Conservez l’ancienne application et ses données. Tests sur appareil à venir. L’envoi automatique des erreurs est désactivé. Les données de la version QA restent séparées.
 
-[v1.2.0-rc.5](https://github.com/chuaknoel/Setlog-Releases/releases/tag/v1.2.0-rc.5)  |  [SHA-256](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/SHA256SUMS)
+[v1.2.0](https://github.com/chuaknoel/Setlog-Releases/releases/tag/v1.2.0)  |  [SHA-256](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0/SHA256SUMS)
 
 ## Droits d’auteur et crédits
 

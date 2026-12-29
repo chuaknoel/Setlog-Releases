@@ -1,12 +1,12 @@
-# Setlog 1.2.0-rc.5
+# Setlog 1.2.0
 
 [한국어](./NOTES.ko.md) | [English](./NOTES.en.md) | [日本語](./NOTES.ja.md) | [Français](./NOTES.fr.md) | **Deutsch**
 
 **Offizielle Version** · Android 8+
 
-[APK herunterladen](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk) · [Webseite](https://chuaknoel.github.io/Setlog-Releases/)
+[APK herunterladen](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0/Setlog-1.2.0.apk) · [Webseite](https://chuaknoel.github.io/Setlog-Releases/)
 
-Die signierte APK ist unverändert. Wer diese Version bereits nutzt, muss sie nicht erneut installieren.
+Wenn du die vorherige GitHub-Version nutzt, installiere die neue APK als Update, ohne die App zu deinstallieren. Das Signaturzertifikat bleibt gleich.
 
 Diese Version wird neben 1.1 installiert. Daten werden nicht automatisch übernommen. Behalte die alte App und ihre Daten. Gerätetests stehen noch aus. Die automatische Fehlerübermittlung ist deaktiviert. Die QA-Version speichert Daten getrennt.
 

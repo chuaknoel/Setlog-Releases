@@ -130,7 +130,7 @@ const copy={
 };
 const releaseNotes={
   "ko": [
-    "설치 파일은 그대로 유지했습니다. 이미 같은 버전을 사용 중이라면 다시 설치할 필요가 없습니다.",
+    "기존 GitHub 배포판을 사용 중이라면 앱을 삭제하지 말고 새 APK로 업데이트하세요. 앱 서명은 그대로 유지했습니다.",
     "## 달라진 점",
     "- 지난 운동을 고치면서 세트를 추가하면 그날에 저장합니다. 같은 운동은 하루에 최대 5세트까지 기록할 수 있습니다.",
     "- 운동 이름의 띄어쓰기와 표기가 달라도 더 쉽게 찾을 수 있습니다.",
@@ -144,7 +144,7 @@ const releaseNotes={
     "자정을 넘긴 기록 편집, 휴대폰 키보드의 소수점 입력, 여러 파일 저장 중 취소와 재시도를 확인합니다."
   ],
   "en": [
-    "The signed APK is unchanged. If you already have this build, you do not need to reinstall it.",
+    "If you installed the previous GitHub build, update it with the new APK without uninstalling the app. The signing certificate is unchanged.",
     "## What changed",
     "- Adding a set while editing an earlier workout now saves it to that date. The limit is five sets per exercise per day.",
     "- Search recognizes more spellings and spacing variations in exercise names.",
@@ -158,7 +158,7 @@ const releaseNotes={
     "Editing across midnight, entering decimals on the phone keyboard and retrying a multi-file export after canceling."
   ],
   "ja": [
-    "署名済み APK に変更はありません。同じバージョンをお使いの場合、再インストールは不要です。",
+    "GitHub で配布した前のバージョンをお使いの場合、アプリを削除せずに新しい APK で更新してください。署名証明書は同じです。",
     "## 主な変更点",
     "- 過去のトレーニングを編集してセットを追加すると、その日付で保存されます。1種目につき1日5セットまで記録できます。",
     "- 種目名の表記やスペースの違いに対応し、検索しやすくなりました。",
@@ -172,7 +172,7 @@ const releaseNotes={
     "日付をまたぐ編集、端末のキーボードでの小数入力、分割保存を中止した後の再試行を確認します。"
   ],
   "fr": [
-    "L’APK signé reste inchangé. Si vous utilisez déjà cette version, il est inutile de la réinstaller.",
+    "Si vous utilisez la version précédente publiée sur GitHub, installez le nouvel APK sans désinstaller l’application. Le certificat de signature reste le même.",
     "## Nouveautés",
     "- Lorsque vous modifiez une ancienne séance, les séries ajoutées gardent la date de cette séance. La limite est de cinq séries par exercice et par jour.",
     "- La recherche accepte davantage de variantes orthographiques et d’espacements dans les noms d’exercices.",
@@ -186,7 +186,7 @@ const releaseNotes={
     "Vérifier la modification d’une séance à minuit, la saisie de décimales sur le clavier du téléphone et la reprise de l’export en plusieurs fichiers après annulation."
   ],
   "de": [
-    "Die signierte APK ist unverändert. Wer diese Version bereits nutzt, muss sie nicht erneut installieren.",
+    "Wenn du die vorherige GitHub-Version nutzt, installiere die neue APK als Update, ohne die App zu deinstallieren. Das Signaturzertifikat bleibt gleich.",
     "## Änderungen",
     "- Ergänzt du einen Satz in einem früheren Training, wird er für den damaligen Tag gespeichert. Pro Übung und Tag kannst du bis zu fünf Sätze erfassen.",
     "- Die Suche erkennt mehr Schreibweisen von Übungsnamen, auch bei abweichenden Leerzeichen.",

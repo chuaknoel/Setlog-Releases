@@ -15,13 +15,13 @@ Search 121 exercises by equipment or movement. Check the illustrations and log u
 
 The progress index starts at 1 on the first recorded day for each exercise. Separate charts show load, reps or duration. The level counts distinct training days.
 
-## Official release · 1.2.0-rc.5
+## Official release · 1.2.0
 
-Android 8+  |  [Download APK](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk)  |  [Release notes](./release/NOTES.en.md)  |  [Website](https://chuaknoel.github.io/Setlog-Releases/)
+Android 8+  |  [Download APK](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0/Setlog-1.2.0.apk)  |  [Release notes](./release/NOTES.en.md)  |  [Website](https://chuaknoel.github.io/Setlog-Releases/)
 
 Installs alongside 1.1. Records do not transfer automatically. Keep the old app and its data. Device testing is pending. Automatic error reporting is off. The QA build stores data separately.
 
-[v1.2.0-rc.5](https://github.com/chuaknoel/Setlog-Releases/releases/tag/v1.2.0-rc.5)  |  [SHA-256](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/SHA256SUMS)
+[v1.2.0](https://github.com/chuaknoel/Setlog-Releases/releases/tag/v1.2.0)  |  [SHA-256](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0/SHA256SUMS)
 
 ## Copyright and credits
 

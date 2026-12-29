@@ -1,12 +1,12 @@
-# 세트로그 1.2.0-rc.5
+# 세트로그 1.2.0
 
 **한국어** | [English](./NOTES.en.md) | [日本語](./NOTES.ja.md) | [Français](./NOTES.fr.md) | [Deutsch](./NOTES.de.md)
 
 **정식 릴리스** · Android 8+
 
-[APK 다운로드](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk) · [웹사이트](https://chuaknoel.github.io/Setlog-Releases/)
+[APK 다운로드](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0/Setlog-1.2.0.apk) · [웹사이트](https://chuaknoel.github.io/Setlog-Releases/)
 
-설치 파일은 그대로 유지했습니다. 이미 같은 버전을 사용 중이라면 다시 설치할 필요가 없습니다.
+기존 GitHub 배포판을 사용 중이라면 앱을 삭제하지 말고 새 APK로 업데이트하세요. 앱 서명은 그대로 유지했습니다.
 
 1.1과 별도로 설치되며 기록은 자동 이전되지 않아요. 기존 앱과 데이터를 지우지 마세요. 실기기 검증은 진행 전이며 자동 오류 전송은 꺼져 있어요. 기존 QA 앱과 데이터가 분리됩니다.
 

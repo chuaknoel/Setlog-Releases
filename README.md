@@ -15,13 +15,13 @@
 
 첫 운동일을 1로 두는 성장 지수와 종목별 중량·횟수·시간을 구분합니다. 기록 레벨은 운동한 날짜 수에 따라 달라집니다.
 
-## 정식 릴리스 · 1.2.0-rc.5
+## 정식 릴리스 · 1.2.0
 
-Android 8+  |  [APK 다운로드](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk)  |  [업데이트 내역](./release/NOTES.ko.md)  |  [웹사이트](https://chuaknoel.github.io/Setlog-Releases/)
+Android 8+  |  [APK 다운로드](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0/Setlog-1.2.0.apk)  |  [업데이트 내역](./release/NOTES.ko.md)  |  [웹사이트](https://chuaknoel.github.io/Setlog-Releases/)
 
 1.1과 별도로 설치되며 기록은 자동 이전되지 않아요. 기존 앱과 데이터를 지우지 마세요. 실기기 검증은 진행 전이며 자동 오류 전송은 꺼져 있어요. 기존 QA 앱과 데이터가 분리됩니다.
 
-[v1.2.0-rc.5](https://github.com/chuaknoel/Setlog-Releases/releases/tag/v1.2.0-rc.5)  |  [SHA-256](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/SHA256SUMS)
+[v1.2.0](https://github.com/chuaknoel/Setlog-Releases/releases/tag/v1.2.0)  |  [SHA-256](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0/SHA256SUMS)
 
 ## 저작권과 출처
 
