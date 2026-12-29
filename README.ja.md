@@ -15,7 +15,7 @@
 
 成長指数は種目ごとに初日の値を1とします。重量・回数・時間は種目別グラフで確認できます。記録レベルは運動した日数に応じて上がります。
 
-## テスト用プレリリース · 1.2.0-rc.5
+## 正式リリース · 1.2.0-rc.5
 
 Android 8+  |  [APK をダウンロード](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk)  |  [リリースノート](./release/NOTES.ja.md)  |  [ウェブサイト](https://chuaknoel.github.io/Setlog-Releases/)
 
@@ -23,4 +23,12 @@ Android 8+  |  [APK をダウンロード](https://github.com/chuaknoel/Setlog-R
 
 [v1.2.0-rc.5](https://github.com/chuaknoel/Setlog-Releases/releases/tag/v1.2.0-rc.5)  |  [SHA-256](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/SHA256SUMS)
 
-<a href="https://github.com/everkinetic/data">Greg Priday / Everkinetic</a> (adapted) · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+## 著作権とクレジット
+
+© 2026 chuaknoel. All rights reserved.
+
+第三者の画像やソフトウェアには、それぞれのライセンスが適用されます。
+
+一部の運動イラストは [Greg Priday / Everkinetic](https://github.com/everkinetic/data) の原図をもとに色、線、余白を調整しました。変更したイラストにも [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) が適用されます。
+
+[第三者の著作物とライセンス](./THIRD_PARTY.md)

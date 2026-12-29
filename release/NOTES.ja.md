@@ -2,9 +2,11 @@
 
 [한국어](./NOTES.ko.md) | [English](./NOTES.en.md) | **日本語** | [Français](./NOTES.fr.md) | [Deutsch](./NOTES.de.md)
 
-**テスト用プレリリース** · Android 8+
+**正式リリース** · Android 8+
 
 [APK をダウンロード](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk) · [ウェブサイト](https://chuaknoel.github.io/Setlog-Releases/)
+
+署名済み APK に変更はありません。同じバージョンをお使いの場合、再インストールは不要です。
 
 1.1 とは別にインストールされ、記録は自動で移行されません。旧アプリやデータを消さないでください。実機での検証はこれからです。エラーの自動送信は無効です。 QA 版とデータを共有しません。
 
@@ -22,10 +24,20 @@
 
 端末の優先言語のうち、最も優先順位の高い対応言語を使います。対応言語がなければ英語で表示します。アプリ内で上記の5言語から選べます。自動設定にも戻せます。
 
-エラー報告は初期設定でオフです。送信先を設定したビルドでは、同意するとエラーの種類と件数を自動送信します。現在のGitHub版には送信先の設定がないため、報告は送信されません。
+このバージョンでは、エラー報告を自動送信しません。
 
 ## 今後の実機テスト
 
 日付をまたぐ編集、端末のキーボードでの小数入力、分割保存を中止した後の再試行を確認します。
 
 [アプリの紹介](../README.ja.md)
+
+## 著作権とクレジット
+
+© 2026 chuaknoel. All rights reserved.
+
+第三者の画像やソフトウェアには、それぞれのライセンスが適用されます。
+
+一部の運動イラストは [Greg Priday / Everkinetic](https://github.com/everkinetic/data) の原図をもとに色、線、余白を調整しました。変更したイラストにも [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) が適用されます。
+
+[第三者の著作物とライセンス](../THIRD_PARTY.md)

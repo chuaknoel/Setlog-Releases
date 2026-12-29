@@ -2,9 +2,11 @@
 
 [한국어](./NOTES.ko.md) | **English** | [日本語](./NOTES.ja.md) | [Français](./NOTES.fr.md) | [Deutsch](./NOTES.de.md)
 
-**Test pre-release** · Android 8+
+**Official release** · Android 8+
 
 [Download APK](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk) · [Website](https://chuaknoel.github.io/Setlog-Releases/)
+
+The signed APK is unchanged. If you already have this build, you do not need to reinstall it.
 
 Installs alongside 1.1. Records do not transfer automatically. Keep the old app and its data. Device testing is pending. Automatic error reporting is off. The QA build stores data separately.
 
@@ -22,10 +24,20 @@ Records stay on your phone. Export completed sets before switching phones. **Bac
 
 The app uses the first supported language in your phone’s preferences and falls back to English if none match. You can select any of the five languages above in the app or switch back to automatic selection.
 
-Error reporting is off by default. With your consent, a configured build automatically sends error categories and counts. The source on GitHub has no reporting destination configured, so it sends no reports.
+This release does not send automatic error reports.
 
 ## Still to test on a phone
 
 Editing across midnight, entering decimals on the phone keyboard and retrying a multi-file export after canceling.
 
 [About the app](../README.en.md)
+
+## Copyright and credits
+
+© 2026 chuaknoel. All rights reserved.
+
+Third-party artwork and software remain under their respective licenses.
+
+Some exercise illustrations are adapted from [Greg Priday / Everkinetic](https://github.com/everkinetic/data), with changes to colors, linework and spacing. The adaptations are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+[Third-party notices](../THIRD_PARTY.md)

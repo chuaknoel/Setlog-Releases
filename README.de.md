@@ -15,7 +15,7 @@ Suche unter 121 Übungen nach Gerät oder Bewegung. Die Abbildungen zeigen die A
 
 Der Fortschrittsindex beginnt für jede Übung am ersten Trainingstag bei 1. Eigene Diagramme zeigen Gewicht, Wiederholungen oder Dauer. Das Level richtet sich nach den Trainingstagen.
 
-## Testversion · 1.2.0-rc.5
+## Offizielle Version · 1.2.0-rc.5
 
 Android 8+  |  [APK herunterladen](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk)  |  [Versionshinweise](./release/NOTES.de.md)  |  [Webseite](https://chuaknoel.github.io/Setlog-Releases/)
 
@@ -23,4 +23,12 @@ Diese Version wird neben 1.1 installiert. Daten werden nicht automatisch überno
 
 [v1.2.0-rc.5](https://github.com/chuaknoel/Setlog-Releases/releases/tag/v1.2.0-rc.5)  |  [SHA-256](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/SHA256SUMS)
 
-<a href="https://github.com/everkinetic/data">Greg Priday / Everkinetic</a> (adapted) · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+## Urheberrecht und Quellen
+
+© 2026 chuaknoel. All rights reserved.
+
+Für Bilder und Software Dritter gelten die jeweiligen Lizenzen.
+
+Einige Übungsbilder basieren auf Werken von [Greg Priday / Everkinetic](https://github.com/everkinetic/data). Farben, Linien und Abstände wurden angepasst. Auch die Bearbeitungen stehen unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+[Lizenzhinweise zu Drittinhalten](./THIRD_PARTY.md)

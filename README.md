@@ -15,7 +15,7 @@
 
 첫 운동일을 1로 두는 성장 지수와 종목별 중량·횟수·시간을 구분합니다. 기록 레벨은 운동한 날짜 수에 따라 달라집니다.
 
-## 테스트용 사전 릴리스 · 1.2.0-rc.5
+## 정식 릴리스 · 1.2.0-rc.5
 
 Android 8+  |  [APK 다운로드](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk)  |  [업데이트 내역](./release/NOTES.ko.md)  |  [웹사이트](https://chuaknoel.github.io/Setlog-Releases/)
 
@@ -23,4 +23,12 @@ Android 8+  |  [APK 다운로드](https://github.com/chuaknoel/Setlog-Releases/r
 
 [v1.2.0-rc.5](https://github.com/chuaknoel/Setlog-Releases/releases/tag/v1.2.0-rc.5)  |  [SHA-256](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/SHA256SUMS)
 
-<a href="https://github.com/everkinetic/data">Greg Priday / Everkinetic</a> (adapted) · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+## 저작권과 출처
+
+© 2026 chuaknoel. All rights reserved.
+
+별도 라이선스가 있는 그림과 소프트웨어에는 해당 라이선스가 적용됩니다.
+
+일부 운동 그림은 [Greg Priday / Everkinetic](https://github.com/everkinetic/data)의 원본을 바탕으로 색상, 선과 여백을 조정했습니다. 수정한 그림에도 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)를 적용합니다.
+
+[외부 자료와 라이선스](./THIRD_PARTY.md)

@@ -15,7 +15,7 @@ Search 121 exercises by equipment or movement. Check the illustrations and log u
 
 The progress index starts at 1 on the first recorded day for each exercise. Separate charts show load, reps or duration. The level counts distinct training days.
 
-## Test pre-release · 1.2.0-rc.5
+## Official release · 1.2.0-rc.5
 
 Android 8+  |  [Download APK](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk)  |  [Release notes](./release/NOTES.en.md)  |  [Website](https://chuaknoel.github.io/Setlog-Releases/)
 
@@ -23,4 +23,12 @@ Installs alongside 1.1. Records do not transfer automatically. Keep the old app 
 
 [v1.2.0-rc.5](https://github.com/chuaknoel/Setlog-Releases/releases/tag/v1.2.0-rc.5)  |  [SHA-256](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/SHA256SUMS)
 
-<a href="https://github.com/everkinetic/data">Greg Priday / Everkinetic</a> (adapted) · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+## Copyright and credits
+
+© 2026 chuaknoel. All rights reserved.
+
+Third-party artwork and software remain under their respective licenses.
+
+Some exercise illustrations are adapted from [Greg Priday / Everkinetic](https://github.com/everkinetic/data), with changes to colors, linework and spacing. The adaptations are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+[Third-party notices](./THIRD_PARTY.md)

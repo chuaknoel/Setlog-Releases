@@ -7,8 +7,8 @@ const copy={
       "언어",
       "브라우저 언어",
       "앱 소개",
-      "출시 후보 노트",
-      "테스트용 사전 릴리스",
+      "릴리스 노트",
+      "정식 릴리스",
       "1.1과 별도로 설치되며 기록은 자동 이전되지 않아요. 기존 앱과 데이터를 지우지 마세요. 실기기 검증은 진행 전이며 자동 오류 전송은 꺼져 있어요.",
       "기록 화면 예시",
       "기기에 저장",
@@ -33,7 +33,7 @@ const copy={
       "Browser language",
       "Read the overview",
       "Release notes",
-      "Test pre-release",
+      "Official release",
       "Installs alongside 1.1. Records do not transfer automatically. Keep the old app and its data. Device testing is pending. Automatic error reporting is off.",
       "Screen previews",
       "Stored on your device",
@@ -58,7 +58,7 @@ const copy={
       "ブラウザの言語",
       "アプリの紹介",
       "リリースノート",
-      "テスト用プレリリース",
+      "正式リリース",
       "1.1 とは別にインストールされ、記録は自動で移行されません。旧アプリやデータを消さないでください。実機での検証はこれからです。エラーの自動送信は無効です。",
       "画面例",
       "端末に保存",
@@ -83,7 +83,7 @@ const copy={
       "Langue du navigateur",
       "Présentation",
       "Notes de version",
-      "Préversion de test",
+      "Version officielle",
       "Cette version s’installe à côté de la 1.1. Les données ne sont pas transférées automatiquement. Conservez l’ancienne application et ses données. Tests sur appareil à venir. L’envoi automatique des erreurs est désactivé.",
       "Aperçu des écrans",
       "Stockage sur l’appareil",
@@ -108,7 +108,7 @@ const copy={
       "Browsersprache",
       "Zur App",
       "Versionshinweise",
-      "Testversion",
+      "Offizielle Version",
       "Diese Version wird neben 1.1 installiert. Daten werden nicht automatisch übernommen. Behalte die alte App und ihre Daten. Gerätetests stehen noch aus. Die automatische Fehlerübermittlung ist deaktiviert.",
       "Bildschirmvorschau",
       "Auf dem Gerät gespeichert",
@@ -130,6 +130,7 @@ const copy={
 };
 const releaseNotes={
   "ko": [
+    "설치 파일은 그대로 유지했습니다. 이미 같은 버전을 사용 중이라면 다시 설치할 필요가 없습니다.",
     "## 달라진 점",
     "- 지난 운동을 고치면서 세트를 추가하면 그날에 저장합니다. 같은 운동은 하루에 최대 5세트까지 기록할 수 있습니다.",
     "- 운동 이름의 띄어쓰기와 표기가 달라도 더 쉽게 찾을 수 있습니다.",
@@ -138,11 +139,12 @@ const releaseNotes={
     "기록은 기기에 저장합니다. 휴대폰을 바꾸기 전에 완료한 세트를 내보내세요. 백업은 암호화되지 않습니다. 개인 공간에 보관하고, 파일이 여러 개면 모든 파일을 하나씩 복원하세요. 파일당 최대 크기는 4 MiB입니다. 같은 날짜에 같은 운동이 이미 있으면 해당 운동은 건너뜁니다.",
     "## 언어와 오류 보고",
     "휴대폰의 선호 언어 중 지원하는 첫 번째 언어를 사용합니다. 지원하는 언어가 없으면 영어로 표시합니다. 앱에서 위 다섯 언어 중 하나를 선택하거나 자동 설정으로 돌아갈 수 있습니다.",
-    "오류 보고는 기본적으로 꺼져 있습니다. 수신처가 설정된 버전에서 동의하면 오류 유형과 건수를 자동 전송합니다. 현재 GitHub 소스에는 수신처가 없어 전송되지 않습니다.",
+    "이번 버전은 오류 보고를 자동으로 전송하지 않습니다.",
     "## 실기기 확인 예정",
     "자정을 넘긴 기록 편집, 휴대폰 키보드의 소수점 입력, 여러 파일 저장 중 취소와 재시도를 확인합니다."
   ],
   "en": [
+    "The signed APK is unchanged. If you already have this build, you do not need to reinstall it.",
     "## What changed",
     "- Adding a set while editing an earlier workout now saves it to that date. The limit is five sets per exercise per day.",
     "- Search recognizes more spellings and spacing variations in exercise names.",
@@ -151,11 +153,12 @@ const releaseNotes={
     "Records stay on your phone. Export completed sets before switching phones. Backups are unencrypted. Keep them private. Each file holds up to 4 MiB. If there are several parts, restore each file separately. If the exercise already has a record for that date, the import skips that exercise.",
     "## Language and error reporting",
     "The app uses the first supported language in your phone’s preferences and falls back to English if none match. You can select any of the five languages above in the app or switch back to automatic selection.",
-    "Error reporting is off by default. With your consent, a configured build automatically sends error categories and counts. The source on GitHub has no reporting destination configured, so it sends no reports.",
+    "This release does not send automatic error reports.",
     "## Still to test on a phone",
     "Editing across midnight, entering decimals on the phone keyboard and retrying a multi-file export after canceling."
   ],
   "ja": [
+    "署名済み APK に変更はありません。同じバージョンをお使いの場合、再インストールは不要です。",
     "## 主な変更点",
     "- 過去のトレーニングを編集してセットを追加すると、その日付で保存されます。1種目につき1日5セットまで記録できます。",
     "- 種目名の表記やスペースの違いに対応し、検索しやすくなりました。",
@@ -164,11 +167,12 @@ const releaseNotes={
     "記録は端末に保存されます。機種変更の前に完了したセットを書き出してください。バックアップは暗号化されません。 他の人がアクセスできない場所に保管してください。1ファイルの上限は4 MiBです。分割された場合は、すべてのファイルを1つずつ復元してください。同じ日付に同じ種目の記録があれば、その種目はスキップされます。",
     "## 言語とエラー報告",
     "端末の優先言語のうち、最も優先順位の高い対応言語を使います。対応言語がなければ英語で表示します。アプリ内で上記の5言語から選べます。自動設定にも戻せます。",
-    "エラー報告は初期設定でオフです。送信先を設定したビルドでは、同意するとエラーの種類と件数を自動送信します。現在のGitHub版には送信先の設定がないため、報告は送信されません。",
+    "このバージョンでは、エラー報告を自動送信しません。",
     "## 今後の実機テスト",
     "日付をまたぐ編集、端末のキーボードでの小数入力、分割保存を中止した後の再試行を確認します。"
   ],
   "fr": [
+    "L’APK signé reste inchangé. Si vous utilisez déjà cette version, il est inutile de la réinstaller.",
     "## Nouveautés",
     "- Lorsque vous modifiez une ancienne séance, les séries ajoutées gardent la date de cette séance. La limite est de cinq séries par exercice et par jour.",
     "- La recherche accepte davantage de variantes orthographiques et d’espacements dans les noms d’exercices.",
@@ -177,11 +181,12 @@ const releaseNotes={
     "Les données restent sur le téléphone. Exportez vos séries terminées avant de changer d’appareil. Les sauvegardes ne sont pas chiffrées. Conservez-les dans un espace privé. Chaque fichier est limité à 4 Mio. Si la sauvegarde est fractionnée, restaurez tous les fichiers un par un. L’importation ignore un exercice déjà enregistré à la même date.",
     "## Langue et rapports d’erreurs",
     "L’application choisit la première langue prise en charge dans les préférences du téléphone. À défaut, elle utilise l’anglais. Vous pouvez choisir l’une des cinq langues ci-dessus dans l’application ou rétablir la sélection automatique.",
-    "Les rapports d’erreurs sont désactivés par défaut. Dans une version configurée à cet effet, ils transmettent automatiquement les types d’erreurs et leur fréquence avec votre accord. Le code sur GitHub ne contient aucune adresse de destination et n’envoie donc aucun rapport.",
+    "Cette version n’envoie aucun rapport d’erreur automatique.",
     "## Tests à réaliser sur téléphone",
     "Vérifier la modification d’une séance à minuit, la saisie de décimales sur le clavier du téléphone et la reprise de l’export en plusieurs fichiers après annulation."
   ],
   "de": [
+    "Die signierte APK ist unverändert. Wer diese Version bereits nutzt, muss sie nicht erneut installieren.",
     "## Änderungen",
     "- Ergänzt du einen Satz in einem früheren Training, wird er für den damaligen Tag gespeichert. Pro Übung und Tag kannst du bis zu fünf Sätze erfassen.",
     "- Die Suche erkennt mehr Schreibweisen von Übungsnamen, auch bei abweichenden Leerzeichen.",
@@ -190,9 +195,36 @@ const releaseNotes={
     "Deine Einträge bleiben auf dem Gerät. Exportiere abgeschlossene Sätze vor einem Gerätewechsel. Sicherungsdateien sind unverschlüsselt. Bewahre sie geschützt auf. Jede Datei ist höchstens 4 MiB groß. Stelle bei mehreren Teilen jede Datei einzeln wieder her. Ist eine Übung für diesen Tag bereits erfasst, überspringt der Import diese Übung.",
     "## Sprache und Fehlerberichte",
     "Die App verwendet die erste unterstützte Sprache in der Sprachliste deines Smartphones. Gibt es keine Übereinstimmung, erscheint die Oberfläche auf Englisch. In der App kannst du eine der fünf oben genannten Sprachen wählen oder zur automatischen Auswahl zurückkehren.",
-    "Fehlerberichte sind standardmäßig deaktiviert. Mit deiner Zustimmung sendet eine entsprechend konfigurierte Version automatisch Fehlerarten und deren Häufigkeit. Im Quellcode auf GitHub ist keine Zieladresse hinterlegt. Daher werden keine Berichte gesendet.",
+    "Diese Version sendet keine automatischen Fehlerberichte.",
     "## Noch auf dem Smartphone zu prüfen",
     "Training über Mitternacht bearbeiten, Dezimalzahlen mit der Bildschirmtastatur eingeben und den Export mehrerer Dateien nach einem Abbruch wiederholen."
+  ]
+};
+const credits={
+  "ko": [
+    "별도 라이선스가 있는 그림과 소프트웨어에는 해당 라이선스가 적용됩니다.",
+    "외부 자료와 라이선스",
+    "일부 운동 그림은 {art}의 원본을 바탕으로 색상, 선과 여백을 조정했습니다. 수정한 그림에도 {cc}를 적용합니다."
+  ],
+  "en": [
+    "Third-party artwork and software remain under their respective licenses.",
+    "Third-party notices",
+    "Some exercise illustrations are adapted from {art}, with changes to colors, linework and spacing. The adaptations are licensed under {cc}."
+  ],
+  "ja": [
+    "第三者の画像やソフトウェアには、それぞれのライセンスが適用されます。",
+    "第三者の著作物とライセンス",
+    "一部の運動イラストは {art} の原図をもとに色、線、余白を調整しました。変更したイラストにも {cc} が適用されます。"
+  ],
+  "fr": [
+    "Les illustrations et logiciels tiers restent soumis à leurs licences respectives.",
+    "Licences des tiers",
+    "Certaines illustrations d’exercices sont adaptées des œuvres de {art}. Les couleurs, les traits et les marges ont été ajustés. Les adaptations sont diffusées sous licence {cc}."
+  ],
+  "de": [
+    "Für Bilder und Software Dritter gelten die jeweiligen Lizenzen.",
+    "Lizenzhinweise zu Drittinhalten",
+    "Einige Übungsbilder basieren auf Werken von {art}. Farben, Linien und Abstände wurden angepasst. Auch die Bearbeitungen stehen unter {cc}."
   ]
 };
 const key=product.toLowerCase()+'.pages.language';
@@ -221,6 +253,13 @@ function render(){
    node.textContent=line.replace(/^## /,'').replace(/^- /,'• ');return node;
  }));
  get('stage').textContent=ui[4]; get('status').textContent=ui[5];
+ const [terms,label,adaptation]=credits[locale];
+ get('license').textContent=terms;
+ get('thirdparty').textContent=label;
+ const artists=get('artists');
+ const [art,cc]=artists.querySelectorAll('a');
+ const [before,middle,after]=adaptation.split(/\{art\}|\{cc\}/);
+ artists.replaceChildren(before,art,middle,cc,after);
  get('tabs').setAttribute('aria-label',ui[6]); get('device').textContent=ui[7];
  get('sample').textContent=ui[8];
  if(get('demo')){get('demo').textContent=ui[9];get('local').textContent=ui[10]}

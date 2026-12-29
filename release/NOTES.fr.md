@@ -2,9 +2,11 @@
 
 [한국어](./NOTES.ko.md) | [English](./NOTES.en.md) | [日本語](./NOTES.ja.md) | **Français** | [Deutsch](./NOTES.de.md)
 
-**Préversion de test** · Android 8+
+**Version officielle** · Android 8+
 
 [Télécharger l’APK](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk) · [Site web](https://chuaknoel.github.io/Setlog-Releases/)
+
+L’APK signé reste inchangé. Si vous utilisez déjà cette version, il est inutile de la réinstaller.
 
 Cette version s’installe à côté de la 1.1. Les données ne sont pas transférées automatiquement. Conservez l’ancienne application et ses données. Tests sur appareil à venir. L’envoi automatique des erreurs est désactivé. Les données de la version QA restent séparées.
 
@@ -22,10 +24,20 @@ Les données restent sur le téléphone. Exportez vos séries terminées avant d
 
 L’application choisit la première langue prise en charge dans les préférences du téléphone. À défaut, elle utilise l’anglais. Vous pouvez choisir l’une des cinq langues ci-dessus dans l’application ou rétablir la sélection automatique.
 
-Les rapports d’erreurs sont désactivés par défaut. Dans une version configurée à cet effet, ils transmettent automatiquement les types d’erreurs et leur fréquence avec votre accord. Le code sur GitHub ne contient aucune adresse de destination et n’envoie donc aucun rapport.
+Cette version n’envoie aucun rapport d’erreur automatique.
 
 ## Tests à réaliser sur téléphone
 
 Vérifier la modification d’une séance à minuit, la saisie de décimales sur le clavier du téléphone et la reprise de l’export en plusieurs fichiers après annulation.
 
 [Présentation de l’application](../README.fr.md)
+
+## Droits d’auteur et crédits
+
+© 2026 chuaknoel. All rights reserved.
+
+Les illustrations et logiciels tiers restent soumis à leurs licences respectives.
+
+Certaines illustrations d’exercices sont adaptées des œuvres de [Greg Priday / Everkinetic](https://github.com/everkinetic/data). Les couleurs, les traits et les marges ont été ajustés. Les adaptations sont diffusées sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+[Licences des tiers](../THIRD_PARTY.md)

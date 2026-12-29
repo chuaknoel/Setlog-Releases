@@ -2,9 +2,11 @@
 
 **한국어** | [English](./NOTES.en.md) | [日本語](./NOTES.ja.md) | [Français](./NOTES.fr.md) | [Deutsch](./NOTES.de.md)
 
-**테스트용 사전 릴리스** · Android 8+
+**정식 릴리스** · Android 8+
 
 [APK 다운로드](https://github.com/chuaknoel/Setlog-Releases/releases/download/v1.2.0-rc.5/Setlog-1.2.0-rc.5.apk) · [웹사이트](https://chuaknoel.github.io/Setlog-Releases/)
+
+설치 파일은 그대로 유지했습니다. 이미 같은 버전을 사용 중이라면 다시 설치할 필요가 없습니다.
 
 1.1과 별도로 설치되며 기록은 자동 이전되지 않아요. 기존 앱과 데이터를 지우지 마세요. 실기기 검증은 진행 전이며 자동 오류 전송은 꺼져 있어요. 기존 QA 앱과 데이터가 분리됩니다.
 
@@ -22,10 +24,20 @@
 
 휴대폰의 선호 언어 중 지원하는 첫 번째 언어를 사용합니다. 지원하는 언어가 없으면 영어로 표시합니다. 앱에서 위 다섯 언어 중 하나를 선택하거나 자동 설정으로 돌아갈 수 있습니다.
 
-오류 보고는 기본적으로 꺼져 있습니다. 수신처가 설정된 버전에서 동의하면 오류 유형과 건수를 자동 전송합니다. 현재 GitHub 소스에는 수신처가 없어 전송되지 않습니다.
+이번 버전은 오류 보고를 자동으로 전송하지 않습니다.
 
 ## 실기기 확인 예정
 
 자정을 넘긴 기록 편집, 휴대폰 키보드의 소수점 입력, 여러 파일 저장 중 취소와 재시도를 확인합니다.
 
 [앱 소개](../README.md)
+
+## 저작권과 출처
+
+© 2026 chuaknoel. All rights reserved.
+
+별도 라이선스가 있는 그림과 소프트웨어에는 해당 라이선스가 적용됩니다.
+
+일부 운동 그림은 [Greg Priday / Everkinetic](https://github.com/everkinetic/data)의 원본을 바탕으로 색상, 선과 여백을 조정했습니다. 수정한 그림에도 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)를 적용합니다.
+
+[외부 자료와 라이선스](../THIRD_PARTY.md)
